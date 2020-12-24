@@ -31,10 +31,12 @@ $ cat < /etc/systemd/system/node_exporter
 # Paste the text below and press CTRL+C
 
 [Unit]
+
 Description=Prometheus exporter for machine metrics
 Documentation=https://github.com/prometheus/node_exporter
 
 [Service]
+
 Restart=always
 ExecStart=/opt/monitoring/prometheus/node_exporter/node_exporter --collector.systemd
 
@@ -43,6 +45,7 @@ TimeoutStopSec=20s
 SendSIGKILL=no
 
 [Install]
+
 WantedBy=multi-user.target
 
 3. Run the commands to enable the unit file on boot and start the service
